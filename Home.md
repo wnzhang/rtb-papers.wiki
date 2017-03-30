@@ -12,9 +12,10 @@ upstream	https://github.com/wnzhang/rtb-papers.git (push)
 git remote add upstream https://github.com/wnzhang/rtb-papers.git  
 ```
 
-## If not already setup run
+## Updating with remote
 ```shell
 git fetch upstream
 git checkout master
 git merge upstream/master
 ```
+## Push changes to github
